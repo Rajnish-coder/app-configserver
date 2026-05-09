@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: product-service
+  profiles:
+    active: default
+  datasource:
+    url: jdbc:postgresql://localhost:5432/product?Timezone=Asia/Kolkata
+   # url: jdbc:postgresql://ep-spring-cake-amqrlxiy-pooler.c-5.us-east-1.aws.neon.tech/product?sslmode=require&channel_binding=require
+    username: admin
+    password: admin
+  jpa:
+    database: POSTGRESQL
+    show-sql: true
+    hibernate:
+      ddl-auto: update
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8081
